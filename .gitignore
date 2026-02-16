@@ -1,0 +1,16 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Node
+node_modules/
+dist/
+
+# Spring
+target/
+
+# Mac
+.DS_Store
+
+# Env
+.env
